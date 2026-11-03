@@ -1,11 +1,12 @@
 {
   "product": "starbrook-android",
-  "versionCode": 42,
-  "versionName": "0.4.28-beta",
-  "url": "https://github.com/brookstarone/starbrook-releases/releases/download/v0.4.28-beta/StarBrook-0.4.28-beta-arm64.apk",
-  "sha256": "533e8c0c9adf72d6af84fb2aa6ca2ccefb77481066f1db0b90e44c65f6debcef",
-  "notes": "StarBrook 0.4.28: News arrives with Morning and Evening editions, live market quotes, and a fresh Mountain icon.",
+  "versionCode": 72,
+  "versionName": "0.4.58",
+  "url": "https://github.com/brookstarone/starbrook-releases/releases/download/v0.4.58/StarBrook-0.4.58-arm64.apk",
+  "sha256": "ed0706bc3c2f88bd4e7910050ddce83891e05c4510e3c9f2a6b2ea224c0169d0",
+  "size": 149294163,
+  "notes": "StarBrook 0.4.58",
   "signer_sha256": "52a9cf6e4ffd0d35dea41e84db21347931f59ea60c2a1ab351b09361fd29f7e1",
-  "previous_versionCode": 41,
-  "published_at": "2026-10-27T17:45:42Z"
+  "previous_versionCode": 71,
+  "published_at": "2026-11-03T03:30:17Z"
 }
