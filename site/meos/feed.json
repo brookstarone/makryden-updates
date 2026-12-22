@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "product": "meos",
-  "sequence": 39,
-  "issued_at": "2026-10-14T02:35:19Z",
-  "expires_at": "2026-10-28T02:35:19Z",
+  "sequence": 40,
+  "issued_at": "2026-12-22T01:29:01Z",
+  "expires_at": "2027-01-05T01:29:01Z",
   "rings": {
     "ring0": {
       "version": "20261040",

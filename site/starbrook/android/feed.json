@@ -1,12 +1,12 @@
 {
   "product": "starbrook-android",
-  "versionCode": 72,
-  "versionName": "0.4.58",
-  "url": "https://github.com/brookstarone/starbrook-releases/releases/download/v0.4.58/StarBrook-0.4.58-arm64.apk",
-  "sha256": "ed0706bc3c2f88bd4e7910050ddce83891e05c4510e3c9f2a6b2ea224c0169d0",
-  "size": 149294163,
-  "notes": "StarBrook 0.4.58",
+  "versionCode": 76,
+  "versionName": "0.4.62",
+  "url": "https://github.com/brookstarone/starbrook-releases/releases/download/v0.4.62/StarBrook-0.4.62-arm64.apk",
+  "sha256": "65a2335b13a42b02585e58d41378248a4604a4944a331680ec8975227f178127",
+  "size": 140467937,
+  "notes": "StarBrook 0.4.62",
   "signer_sha256": "52a9cf6e4ffd0d35dea41e84db21347931f59ea60c2a1ab351b09361fd29f7e1",
-  "previous_versionCode": 71,
-  "published_at": "2026-11-03T03:30:17Z"
+  "previous_versionCode": 72,
+  "published_at": "2026-12-22T01:10:09Z"
 }
